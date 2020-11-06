@@ -1,5 +1,3 @@
-# Home page
-
 ## There are two options for setup homepage:
 1. **By default homepage displays 10 latest products** - default WordPress feature, `index.php` is a template.
     <details><summary>Show details</summary>
