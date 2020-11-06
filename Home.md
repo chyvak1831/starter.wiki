@@ -31,4 +31,4 @@ Create page firstly using template 'Home' and then select as static page.
 * ACF: `Home`
 * css: `pages/_home.scss`
 * js: `home_page.js`
-* tpl: `index.php` and `page-home.php`
+* tpl: `index.php` and `templates/page-home.php`
