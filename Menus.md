@@ -40,5 +40,3 @@ V) Add mobile menu.
 <details><summary><strong>Mobile menu GIF example</strong></summary>
   <img src="https://github.com/chyvak1831/starter_img/blob/master/menu_mobile.gif?raw=true" alt="Mobile Menu">
 </details>
-
-***
