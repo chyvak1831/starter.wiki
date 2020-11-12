@@ -1,6 +1,3 @@
-
-# 📁 Theme structure
-
 ```bash
 themes/starter/   # → Root of Starter theme
 ├── assets/                                 # → Theme assets: css, js, svg icons
