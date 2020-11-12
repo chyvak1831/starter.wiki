@@ -1,0 +1,2 @@
+Used **default wordpress comment** feature extended by custom cool features: recaptcha, ajax for submit comment and load to front, image field, extended rating.  
+### More documentation and examples *coming soon*!
