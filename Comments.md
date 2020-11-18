@@ -14,3 +14,7 @@ Aren't all default features supported by Starter.
 
 ### Other comment settings.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
+
+* **Comment author must fill out name and email** - it require name&email for submit comment, used in file `woocommerce-custom\comment\comment-form.php` to add front validation.
+* **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. Used in file `woocommerce-custom\comment\comment-section.php`.
+* **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** does not supports.
