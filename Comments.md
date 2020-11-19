@@ -37,3 +37,17 @@ All these settings pure backend - so works as expected.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/05.jpg?raw=true" alt="Comment - Avatar">
 
 Does not supports
+<br><br>
+
+
+## WooCommerce Reviews feature.
+Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&tab=products` and on each single product in "Advanced" tab.  
+All default features supported by Starter.
+
+### Enable reviews
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
+
+<br><br>
+
+### Product ratings
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/07.jpg?raw=true" alt="Woo rating">
