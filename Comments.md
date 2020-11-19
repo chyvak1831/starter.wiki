@@ -1,6 +1,6 @@
 Starter using **default WordPress comment** & **Woo reviews** features extended by custom *cool* features: recaptcha, ajax for submit comment and load to front, image field, extended rating.  
 
-## WordPress Discussion feature.
+# WordPress Discussion feature.
 Default WP "discussion" setting located at `/wp-admin/options-discussion.php`.  
 Aren't all default features supported by Starter.
 
@@ -17,12 +17,12 @@ Aren't all default features supported by Starter.
 ### Other comment settings.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
 
-* **Comment author must fill out name and email** - it require name&email for submit comment, used in file `woocommerce-custom\comment\comment-form.php` to add front validation.
+* **Comment author must fill out name and email** - it require name&email for submit comment. Used in file `woocommerce-custom\comment\comment-form.php` to add front validation.
 * **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. Used in file `woocommerce-custom\comment\comment-section.php`.
 * **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** - does not supports.
 * **Break comments into pages with [#] top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 * **and the last page displayed by default** - does not supports.
-* **Comments should be displayed with the [newer|older] comments at the top of each page** - comment order: display older/newer comments. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+* **Comments should be displayed with the [newer|older] comments at the top of each page** - comment order: display older/newer comments on single page. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 <br><br>
 
 
@@ -40,12 +40,16 @@ Does not supports
 <br><br>
 
 
-## WooCommerce Reviews feature.
+# WooCommerce Reviews feature.
 Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&tab=products` and on each single product in "Advanced" tab.  
 All default features supported by Starter.
 
 ### Enable reviews
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
+
+* **Enable product reviews** - enable/disable reviews for all products. Used in files `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
+* **Show "verified owner" label on customer reviews** - display badge on review from verified owners. Used in `woocommerce-custom\comment\comment-item.php`.
+* **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Used in files `woocommerce-custom\comment\comment-item.php` and due woo bug `inc\woocommerce\comment\comment-backend.php`.
 
 <br><br>
 
