@@ -8,8 +8,8 @@ Aren't all default features supported by Starter.
 ### Default post settings.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/01.jpg?raw=true" alt="Comment - Default post settings">
 
-* **"Attempt to notify any blogs linked to from the post"** and **"Allow link notifications from other blogs (pingbacks and trackbacks) on new posts"** is recommended to keep disabled (why - read [here](https://themeisle.com/blog/wordpress-pingbacks/)).  
-* **"Allow people to submit comments on new posts"** only changing default state of Woo **"Advanced->Enable reviews"** setting when new product is been creating - see screenshot below:
+* **"Attempt to notify any blogs linked to from the post"** and **"Allow link notifications from other blogs (pingbacks and trackbacks) on new posts"** - is recommended to keep disabled (why - read [here](https://themeisle.com/blog/wordpress-pingbacks/)).  
+* **"Allow people to submit comments on new posts"** - only changing default state of Woo **"Advanced->Enable reviews"** setting when new product is been creating (see screenshot below):
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/02.jpg?raw=true" alt="Comment - Creating New Product">
 <br><br>
 
@@ -17,12 +17,12 @@ Aren't all default features supported by Starter.
 ### Other comment settings.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
 
-* **Comment author must fill out name and email** - it require name&email for submit comment. Used in file `woocommerce-custom\comment\comment-form.php` to add front validation.
+* **Comment author must fill out name and email** - it require name&email for submit comment. Used in file `woocommerce-custom\comment\comment-form.php`.
 * **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. Used in file `woocommerce-custom\comment\comment-section.php`.
 * **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** - does not supports.
-* **Break comments into pages with [#] top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+* **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 * **and the last page displayed by default** - does not supports.
-* **Comments should be displayed with the [newer|older] comments at the top of each page** - comment order: display older/newer comments on single page. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+* **Comments should be displayed with the {newer|older} comments at the top of each page** - comment order: display older/newer comments on single page. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 <br><br>
 
 
@@ -42,7 +42,7 @@ Does not supports
 
 # WooCommerce Reviews feature.
 Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&tab=products` and on each single product in "Advanced" tab.  
-All default features supported by Starter.
+All default woo features supported by Starter.
 
 ### Enable reviews
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
