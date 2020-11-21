@@ -9,6 +9,7 @@ Aren't all default features supported by Starter.
 
 * **"Attempt to notify any blogs linked to from the post"** and **"Allow link notifications from other blogs (pingbacks and trackbacks) on new posts"** - is recommended to keep disabled (why - read [here](https://themeisle.com/blog/wordpress-pingbacks/)).  
 * **"Allow people to submit comments on new posts"** - only changing default state of Woo **"Advanced->Enable reviews"** setting when new product is been creating ([see](#single-product-page))
+<br>
 
 
 ### Other comment settings.
@@ -20,6 +21,7 @@ Aren't all default features supported by Starter.
 * **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 * **and the last page displayed by default** - does not supports.
 * **Comments should be displayed with the {newer|older} comments at the top of each page** - comment order: display older/newer comments on single page. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+<br>
 
 
 ### Email me whenever, Before a comment appears, Comment Moderation, Disallowed Comment Keys
@@ -33,7 +35,7 @@ All these settings pure backend - so works as expected.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/05.jpg?raw=true" alt="Comment - Avatar">
 
 Does not supports
-<br><br><br>
+<br><br><br><br>
 
 
 
@@ -48,6 +50,7 @@ All default woo features supported by Starter.
 * **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and single displays nothing. Used in files `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
 * **Show "verified owner" label on customer reviews** - display verified owners badge in review. Used in `woocommerce-custom\comment\comment-item.php`.
 * **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Used in files `woocommerce-custom\comment\comment-item.php` and due woo bug `inc\woocommerce\comment\comment-backend.php`.
+<br>
 
 
 ### Product ratings
@@ -55,6 +58,7 @@ All default woo features supported by Starter.
 
 * **Enable star rating on reviews** - enable/disable rating. Used in files `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
 * **Star ratings should be required, not optional** - require rating when enabled. Used in files `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`.
+<br>
 
 
 ### Single product page
