@@ -1,10 +1,29 @@
+# Navitaion
+
+- [WordPress Discussion feature](#wordpress-discussion-feature)
+  - [Default post settings](#default-post-settings)
+  - [Email me whenever, Before a comment appears, Comment Moderation, Disallowed Comment Keys](#email-me-whenever-before-a-comment-appears-comment-moderation-disallowed-comment-keys)
+  - [Avatars](#avatars)
+- [WooCommerce Reviews feature](#woocommerce-reviews-feature)
+  - [Enable reviews](#enable-reviews)
+  - [Product ratings](#product-ratings)
+  - [Single product page](#single-product-page)
+- [Custom features](#custom-features)
+  - [Privacy checkbox](#privacy-checkbox)
+  - [Recaptcha](#recaptcha)
+***
+<br>
+
+
+
+
 Starter using **default WordPress comment** & **Woo reviews** features extended by custom *cool* features: recaptcha, ajax for submit comment and load to front, image field, extended rating.  
 
-# WordPress Discussion feature.
+# WordPress Discussion feature
 Default WP "discussion" setting located at `/wp-admin/options-discussion.php`.  
 Aren't all default features supported by Starter.
 
-### Default post settings.
+### Default post settings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/01.jpg?raw=true" alt="Comment - Default post settings">
 
 * **"Attempt to notify any blogs linked to from the post"** and **"Allow link notifications from other blogs (pingbacks and trackbacks) on new posts"** - is recommended to keep disabled (why - read [here](https://themeisle.com/blog/wordpress-pingbacks/)).  
@@ -12,7 +31,7 @@ Aren't all default features supported by Starter.
 <br>
 
 
-### Other comment settings.
+### Other comment settings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
 
 * **Comment author must fill out name and email** - it require name&email for submit comment. Used in file `woocommerce-custom\comment\comment-form.php`.
@@ -40,7 +59,7 @@ Does not supports
 
 
 
-# WooCommerce Reviews feature.
+# WooCommerce Reviews feature
 Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&tab=products` and on each single product in "Advanced" tab.  
 All default woo features supported by Starter.
 
@@ -65,3 +84,14 @@ All default woo features supported by Starter.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/02.jpg?raw=true" alt="Comment - Single Product">
 
 Works **only [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Used in files `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
+
+
+
+
+# Custom features
+Reviews extended by a few cool features, each can be enabled/disabled in customizer.
+
+### Privacy checkbox
+
+
+### Recaptcha
