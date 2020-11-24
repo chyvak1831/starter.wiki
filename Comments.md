@@ -11,6 +11,7 @@
 - [Custom features](#custom-features)
   - [Privacy checkbox](#privacy-checkbox)
   - [Recaptcha](#recaptcha)
+  - [Fileuploader](#fileuploader)
 ***
 <br>
 
@@ -34,12 +35,12 @@ Aren't all default features supported by Starter.
 ### Other comment settings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
 
-* **Comment author must fill out name and email** - it require name&email for submit comment. Used in file `woocommerce-custom\comment\comment-form.php`.
-* **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. Used in file `woocommerce-custom\comment\comment-section.php`.
+* **Comment author must fill out name and email** - it require name&email for submit comment. File: `woocommerce-custom\comment\comment-form.php`.
+* **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. File: `woocommerce-custom\comment\comment-section.php`.
 * **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** - does not supports.
-* **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+* **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Files: `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 * **and the last page displayed by default** - does not supports.
-* **Comments should be displayed with the {newer|older} comments at the top of each page** - comment order: display older/newer comments on single page. Used in files `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
+* **Comments should be displayed with the {newer|older} comments at the top of each page** - comment order: display older/newer comments on single page. Files: `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 <br>
 
 
@@ -66,32 +67,37 @@ All default woo features supported by Starter.
 ### Enable reviews
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
 
-* **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and single displays nothing. Used in files `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
+* **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and single displays nothing. Files: `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
 * **Show "verified owner" label on customer reviews** - display verified owners badge in review. Used in `woocommerce-custom\comment\comment-item.php`.
-* **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Used in files `woocommerce-custom\comment\comment-item.php` and due woo bug `inc\woocommerce\comment\comment-backend.php`.
+* **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Files: `woocommerce-custom\comment\comment-item.php` and due woo bug `inc\woocommerce\comment\comment-backend.php`.
 <br>
 
 
 ### Product ratings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/07.jpg?raw=true" alt="Woo rating">
 
-* **Enable star rating on reviews** - enable/disable rating. Used in files `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
-* **Star ratings should be required, not optional** - require rating when enabled. Used in files `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`.
+* **Enable star rating on reviews** - enable/disable rating. Files: `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
+* **Star ratings should be required, not optional** - require rating when enabled. Files: `inc\woocommerce\comment\comment-backend.php`, `woocommerce-custom\comment\comment-form.php`.
 <br>
 
 
 ### Single product page
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/02.jpg?raw=true" alt="Comment - Single Product">
 
-Works **only [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Used in files `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
+Works **only [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Files: `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
 
 
 
 
 # Custom features
-Reviews extended by a few cool features, each can be enabled/disabled in customizer.
+Reviews extended by a few cool features, each can be enabled/disabled in customizer `/wp-admin/customize.php`.
 
 ### Privacy checkbox
-
+Block sending comment without privacy agreeing. Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
 
 ### Recaptcha
+Block sending comment without passing a recatpcha.
+Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
+
+### Fileuploader
+Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
