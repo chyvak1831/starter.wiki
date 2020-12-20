@@ -67,7 +67,7 @@ Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&t
 ### Enable reviews
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
 
-* **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and single displays nothing. Files: `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
+* **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and on single page displays nothing. Files: `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
 * **Show "verified owner" label on customer reviews** - display verified owners badge in review. Used in `woocommerce-custom\comment\comment-item.php`.
 * **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Files: `woocommerce-custom\comment\comment-item.php` and due [woo bug](https://github.com/woocommerce/woocommerce/issues/28352) `inc\woocommerce\comment\comment-backend.php`.
 <br>
