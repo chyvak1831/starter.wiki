@@ -119,7 +119,7 @@ Block sending comment without privacy agreeing. Files: `inc\woocommerce\comment\
 ### Recaptcha
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/11.jpg?raw=true" alt="Comment - Recaptcha">
 
-Block sending comment without passing a recatpcha. Please notice: recaptcha loads lazyload when user starts to interact with form for avoid influence on pagespeed.  
+Block sending comment without passing a recatpcha. Please notice: recaptcha loads lazyload when user starts to interact with form for avoid influence on pagespeed. Please notice: **recaptcha REQUIRE** google keys, they can be setup at `/wp-admin/customize.php` -> WooCommerce -> Google recaptcha keys.
 Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js` - those files related directly to comment, but in additionally **it's require general recaptcha files** which located at: `inc\recaptcha.php`, `assets\js\modules\recaptcha.js`.
 <br><br>
 
@@ -127,4 +127,27 @@ Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\
 ### Fileuploader
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/12.jpg?raw=true" alt="Comment - File">
 
-Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`.
+Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`. Due [ios](https://stackoverflow.com/a/52079109/7569674) it's still require to use jquery lib, fileuploader uses jquery lib `assets\js\blueimp`.
+<br><br><br><br><br>
+
+
+
+
+# Code
+* ACF: `Comment additional fields`
+* css: `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`, `assets\scss\theme\components\_modal.scss`
+* js: `assets\js\modules\comment.js`, `assets\js\modules\recaptcha.js`
+* tpl:
+    * `woocommerce-custom\global\product-item.php` - rating/count comment in loops
+    * `woocommerce\single-product.php` - rating/comment on single, comments, comment form include
+    * `woocommerce-custom\comment\comment-section.php` - wrapper for comments and comment form
+    * `woocommerce-custom\comment\comment-item.php` - comment item
+    * `woocommerce-custom\comment\comment-image-modal.php` - comment image modal
+    * `woocommerce-custom\comment\comment-form.php` - comment form
+* logic:
+    * `inc\woocommerce\comment\comment.php` - ajax load comment and image comment modal
+    * `inc\woocommerce\comment\comment-backend.php` - custom validations, save custom rating and images
+    * `inc\woocommerce\comment\comment-customizer.php` - customizer settings.
+* dependence - recaptcha:
+    * `inc\recaptcha.php` - recaptcha customizer and function
+    * `assets\js\modules\recaptcha.js` - recaptcha js
