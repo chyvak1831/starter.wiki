@@ -18,7 +18,7 @@
 
 
 
-Starter using **default WordPress comment** & **Woo reviews** features extended by custom *cool* features: recaptcha, ajax for submit comment and load to front, image field, extended rating.  
+Starter uses **default WordPress comment** & **Woo reviews** features extended by custom *cool* features: recaptcha, ajax for submit comment and load to front, image field, extended rating.  
 
 # WordPress Discussion feature
 Default WP "discussion" setting located at `/wp-admin/options-discussion.php`.  
