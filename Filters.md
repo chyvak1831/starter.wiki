@@ -1,6 +1,6 @@
 Starter uses **default woo filter** feature (supported **price** and **attributes** filters) extended by custom cool features.  
 Widget area for add filters to archive is **'Archive product'**.  
-How to work with default woo filter widgets - there are a lot info in internet, for example official docs https://docs.woocommerce.com/document/woocommerce-widgets/ or see below [Filter display types GIF example](#filter_display_type_example).
+How to work with default woo filter widgets - there are a lot info in internet, for example official docs https://docs.woocommerce.com/document/woocommerce-widgets/.
 <br>
 
 ### 📄〽️〰️ Display types
