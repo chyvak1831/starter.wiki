@@ -22,7 +22,7 @@ Starter uses **default WordPress comment** & **Woo reviews** features extended b
 
 # WordPress Discussion feature
 Default WP "discussion" setting located at `/wp-admin/options-discussion.php`.  
-Aren't all default features supported by Starter.
+**Aren't all** default features supports by Starter.
 
 ### Default post settings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/01.jpg?raw=true" alt="Comment - Default post settings">
@@ -39,7 +39,7 @@ Aren't all default features supported by Starter.
 * **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. File: `woocommerce-custom\comment\comment-section.php`.
 * **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** - does not supports.
 * **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Files: `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
-* **and the last page displayed by default** - does not supports.
+* **and the {last|first} page displayed by default** - does not supports (due no pagination for comments).
 * **Comments should be displayed with the {newer|older} comments at the top of each page** - comment order: display older/newer comments on single page. Files: `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
 <br>
 
@@ -62,14 +62,14 @@ Does not supports
 
 # WooCommerce Reviews feature
 Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&tab=products` and on each single product in "Advanced" tab.  
-All default woo features supported by Starter.
+**All** default woo features supports by Starter.
 
 ### Enable reviews
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/06.jpg?raw=true" alt="Woo reviews">
 
 * **Enable product reviews** - enable/disable all reviews for all products: when disabled in loops and single displays nothing. Files: `woocommerce-custom\global\product-item.php` and `woocommerce\single-product.php`.
 * **Show "verified owner" label on customer reviews** - display verified owners badge in review. Used in `woocommerce-custom\comment\comment-item.php`.
-* **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Files: `woocommerce-custom\comment\comment-item.php` and due woo bug `inc\woocommerce\comment\comment-backend.php`.
+* **Reviews can only be left by "verified owners"** - allow reviews for verified owners only. Files: `woocommerce-custom\comment\comment-item.php` and due [woo bug](https://github.com/woocommerce/woocommerce/issues/28352) `inc\woocommerce\comment\comment-backend.php`.
 <br>
 
 
