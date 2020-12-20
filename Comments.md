@@ -1,7 +1,7 @@
 # Navitaion
 
-- [Default WordPress Discussion feature](#wordpress-discussion-feature)
-  - [Default post settings](#default-default-post-settings)
+- [Default WordPress Discussion feature](#default-wordpress-discussion-feature)
+  - [Default post settings](#default-post-settings)
   - [Email me whenever, Before a comment appears, Comment Moderation, Disallowed Comment Keys](#email-me-whenever-before-a-comment-appears-comment-moderation-disallowed-comment-keys)
   - [Avatars](#avatars)
 - [Default WooCommerce Reviews feature](#default-woocommerce-reviews-feature)
