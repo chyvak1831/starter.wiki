@@ -9,7 +9,9 @@
   - [Product ratings](#product-ratings)
   - [Single product page](#single-product-page)
 - [Custom features](#custom-features)
-  - [Privacy checkbox](#privacy-checkbox)
+  - [Extended rating](#extended-rating)
+  - [Low-rating popup](#low-rating-popup)
+  - ["Privacy Policy" checkbox](#privacy-policy-checkbox)
   - [Recaptcha](#recaptcha)
   - [Fileuploader](#fileuploader)
 ***
@@ -55,7 +57,7 @@ All these settings pure backend - so works as expected.
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/05.jpg?raw=true" alt="Comment - Avatar">
 
 Does not supports
-<br><br><br><br>
+<br><br><br><br><br>
 
 
 
@@ -85,19 +87,42 @@ Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&t
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/02.jpg?raw=true" alt="Comment - Single Product">
 
 Works **only when [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Files: `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
+<br><br><br><br><br>
 
 
 
 
 # Custom features
-Reviews extended by a few cool features, each can be enabled/disabled in customizer `/wp-admin/customize.php`.
+Comments extended by a few _cool_ features, each can be enabled/disabled in customizer `/wp-admin/customize.php` -> WooCommerce -> Comments.
 
-### Privacy checkbox
+### Extended rating
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/08.jpg?raw=true" alt="Comment - Extended rating">
+
+Extend default rating up to 3 separate ratings. Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, ACF `Comment additional fields`, `assets\js\modules\comment.js`, `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`.
+<br><br>
+
+
+### Low-rating popup
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/09.jpg?raw=true" alt="Comment - Low-rating popup">
+
+Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute data-minimum-rating="4"). Files: `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, `assets\scss\theme\components\_modal.scss`.
+<br><br>
+
+
+### "Privacy Policy" checkbox
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/10.jpg?raw=true" alt="Comment - 'Privacy Policy' checkbox">
+
 Block sending comment without privacy agreeing. Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
+<br><br>
+
 
 ### Recaptcha
-Block sending comment without passing a recatpcha.
-Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/11.jpg?raw=true" alt="Comment - Recaptcha">
+
+Block sending comment without passing a recatpcha. Please notice: recaptcha loads lazyload when user starts to interact with form for avoid influence on pagespeed.  
+Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js` - those files related directly to comment, but in additionally **it's require general recaptcha files** which located at: `inc\recaptcha.php`, `assets\js\modules\recaptcha.js`.
+<br><br>
+
 
 ### Fileuploader
 Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
