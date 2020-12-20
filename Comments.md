@@ -84,7 +84,7 @@ Default woo "reviews" setting located at `/wp-admin/admin.php?page=wc-settings&t
 ### Single product page
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/02.jpg?raw=true" alt="Comment - Single Product">
 
-Works **only [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Files: `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
+Works **only when [reviews enabled for all products](#enable-reviews)** - allow to disable reviews only for some certain products. Files: `woocommerce-custom\global\product-item.php`, `woocommerce\single-product.php`.
 
 
 
