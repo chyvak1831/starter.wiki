@@ -125,4 +125,6 @@ Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\
 
 
 ### Fileuploader
-Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`.
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/12.jpg?raw=true" alt="Comment - File">
+
+Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`.
