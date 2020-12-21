@@ -42,7 +42,9 @@ Default WP "discussion" setting located at `/wp-admin/options-discussion.php`.
 ### Other comment settings
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/03.jpg?raw=true" alt="Comment - Other comment setting">
 
-* **Comment author must fill out name and email** - it require name&email for submit comment. File: `woocommerce-custom\comment\comment-form.php`.
+* **Comment author must fill out name and email** - it require name&email for submit comment.
+<br>File:
+         * `woocommerce-custom\comment\comment-form.php`.
 * **Users must be registered and logged in to comment (Signup has been disabled. Only members of this site can comment.)** - when enabled for unlogged users form does not available and displays related message. File: `woocommerce-custom\comment\comment-section.php`.
 * **Automatically close comments on posts older than**, **Show comments cookies opt-in checkbox, allowing comment author cookies to be set**, **Enable threaded (nested) comments** - does not supports.
 * **Break comments into pages with {#} top level comments per page** - in Starter sets how many comments load by default and by click "Show more". Files: `woocommerce-custom\comment\comment-section.php` and `inc\woocommerce\comment\comment.php`.
@@ -106,7 +108,7 @@ Comments extended by a few _cool_ features, each can be enabled/disabled in cust
 Extend default rating up to 3 separate ratings.  
 **Default rating**: available to change by changing value in inputs `.js_rating_input`.  
 Because rating calculates by js - _it's require to know the width of each star_, by default it's 22px. If you need to change design so each star element **will change own width - it's require to update attribute** `data-elem-width="22"` for correct rating functional.  
-Files: `woocommerce-custom\global\rating.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, ACF `Comment additional fields`, `assets\js\modules\comment.js`, `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`.
+Files: `woocommerce-custom\global\rating.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, ACF `Comment additional fields`, `assets\js\modules\comment.js`, `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_comment.scss`.
 <br><br>
 
 
@@ -170,7 +172,11 @@ Files: `inc\woocommerce\comment\comment-backend.php`, `assets\scss\theme\snippet
 
 # Code
 * ACF: `Comment additional fields`
-* css: `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_comment.scss`, `assets\scss\theme\components\_modal.scss`, `assets\scss\theme\snippets\_forms.scss`.
+* css:
+    * `assets\scss\theme\woo\_rating.scss` - rating
+    * `assets\scss\theme\woo\_comment.scss` - comment
+    * `assets\scss\theme\components\_modal.scss` - low-rating popup
+    * `assets\scss\theme\snippets\_forms.scss` - extended bootstrap validation and fileuploader
 * js: `assets\js\modules\comment.js`.
 * tpl:
     * `woocommerce-custom\global\product-item.php` - rating/count comment in loops
