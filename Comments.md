@@ -14,6 +14,7 @@
   - ["Privacy Policy" checkbox](#privacy-policy-checkbox)
   - [Recaptcha](#recaptcha)
   - [Fileuploader](#fileuploader)
+- [Code](#code)
 ***
 <br>
 
