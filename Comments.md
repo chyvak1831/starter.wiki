@@ -153,7 +153,7 @@ Files: `woocommerce-custom\comment\comment-item.php`, `inc\woocommerce\comment\c
 # Code
 * ACF: `Comment additional fields`
 * css: `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`, `assets\scss\theme\components\_modal.scss`
-* js: `assets\js\modules\comment.js`, `assets\js\modules\recaptcha.js`
+* js: `assets\js\modules\comment.js`.
 * tpl:
     * `woocommerce-custom\global\product-item.php` - rating/count comment in loops
     * `woocommerce\single-product.php` - rating/comment on single, comments, comment form include
