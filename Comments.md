@@ -16,6 +16,8 @@
   - [Fileuploader](#fileuploader)
   - [Ajax load comments](#ajax-load-comments)
   - [Ajax load comment image modal](#ajax-load-comment-image-modal)
+  - [Ajax send comment](#ajax-send-comment)
+  - [Validation](#validation)
 - [Code](#code)
 ***
 <br>
@@ -101,14 +103,17 @@ Comments extended by a few _cool_ features, each can be enabled/disabled in cust
 ### Extended rating
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/08.jpg?raw=true" alt="Comment - Extended rating">
 
-Extend default rating up to 3 separate ratings. Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, ACF `Comment additional fields`, `assets\js\modules\comment.js`, `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`.
+Extend default rating up to 3 separate ratings.  
+**Default rating**: available to change by changing value in inputs `.js_rating_input`.  
+Because rating calculates by js - _it's require to know the width of each star_, by default it's 22px. If you need to change design so each star element **will change own width - it's require to update attribute** `data-elem-width="22"` for correct rating functional.  
+Files: `woocommerce-custom\global\rating.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `woocommerce-custom\comment\comment-item.php`, ACF `Comment additional fields`, `assets\js\modules\comment.js`, `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`.
 <br><br>
 
 
 ### Low-rating popup
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/09.jpg?raw=true" alt="Comment - Low-rating popup">
 
-Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute data-minimum-rating="4"). Files: `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, `assets\scss\theme\components\_modal.scss`.
+Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute `data-minimum-rating="4"`). Files: `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, `assets\scss\theme\components\_modal.scss`.
 <br><br>
 
 
@@ -130,7 +135,7 @@ Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\
 ### Fileuploader
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/12.jpg?raw=true" alt="Comment - File">
 
-Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`. Due [ios](https://stackoverflow.com/a/52079109/7569674) it's still require to use jquery lib, fileuploader uses jquery lib `assets\js\blueimp`.
+Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`, `assets\scss\theme\snippets\_forms.scss`. Due [ios](https://stackoverflow.com/a/52079109/7569674) it's still require to use jquery lib, fileuploader uses jquery lib `assets\js\blueimp`.
 <br><br>
 
 
@@ -145,6 +150,19 @@ Files: `woocommerce-custom\comment\comment-section.php`, `woocommerce-custom\com
 ### Ajax load comment image modal
 Images in comments are clickable, by click loads image modal via ajax.
 Files: `woocommerce-custom\comment\comment-item.php`, `inc\woocommerce\comment\comment.php` `assets\js\modules\comment.js`.
+<br><br>
+
+
+### Ajax send comment
+Comments sends by ajax.
+Files: `woocommerce-custom\comment\comment-form.php`, `inc\woocommerce\comment\comment-backend.php` `assets\js\modules\comment.js`.
+<br><br>
+
+
+### Validation
+**Frontend validation** processed by html5 `checkValidity()` (file `assets\js\modules\comment.js`) in cooperation with bootstrap validation for validate require fields, and for another validations (like email - has two different validations - required and must be valid) bootstrap extended by `.not_required_feedback` html class (file `assets\scss\theme\snippets\_forms.scss`).  
+**Backend validation** processed by default `$comment->get_error_message()` and in file `inc\woocommerce\comment\comment-backend.php` for catch custom errors (privacy, recaptcha, images, extended rating).
+Files: `inc\woocommerce\comment\comment-backend.php`, `assets\scss\theme\snippets\_forms.scss`, `assets\js\modules\comment.js`.
 <br><br><br><br><br>
 
 
@@ -152,7 +170,7 @@ Files: `woocommerce-custom\comment\comment-item.php`, `inc\woocommerce\comment\c
 
 # Code
 * ACF: `Comment additional fields`
-* css: `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_single_product.scss`, `assets\scss\theme\components\_modal.scss`
+* css: `assets\scss\theme\woo\_rating.scss`, `assets\scss\theme\woo\_comment.scss`, `assets\scss\theme\components\_modal.scss`, `assets\scss\theme\snippets\_forms.scss`.
 * js: `assets\js\modules\comment.js`.
 * tpl:
     * `woocommerce-custom\global\product-item.php` - rating/count comment in loops
