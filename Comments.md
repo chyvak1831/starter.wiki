@@ -14,6 +14,8 @@
   - ["Privacy Policy" checkbox](#privacy-policy-checkbox)
   - [Recaptcha](#recaptcha)
   - [Fileuploader](#fileuploader)
+  - [Ajax load comments](#ajax-load-comments)
+  - [Ajax load comment image modal](#ajax-load-comments)
 - [Code](#code)
 ***
 <br>
@@ -129,6 +131,20 @@ Files: `inc\recaptcha.php`, `inc\woocommerce\comment\comment-backend.php`, `inc\
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/12.jpg?raw=true" alt="Comment - File">
 
 Files: `inc\woocommerce\comment\comment-backend.php`, `inc\woocommerce\comment\comment-customizer.php`, `woocommerce-custom\comment\comment-form.php`, `assets\js\modules\comment.js`, ACF `Comment additional fields`. Due [ios](https://stackoverflow.com/a/52079109/7569674) it's still require to use jquery lib, fileuploader uses jquery lib `assets\js\blueimp`.
+<br><br>
+
+
+### Ajax load comments
+<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/13.jpg?raw=true" alt="Comment - Break comments">
+
+If to setup default WordPress setting 'Break comments into pages with' (and when amount of comments > then setup number) - on single page in comments section appears button 'Show more', by click on this button comments loads via ajax.
+Files: `woocommerce-custom\comment\comment-section.php`, `woocommerce-custom\comment\comment-item.php`, `inc\woocommerce\comment\comment.php` `assets\js\modules\comment.js`.
+<br><br>
+
+
+### Ajax load comment image modal
+Images in comments are clickable, by click loads image modal via ajax.
+Files: `woocommerce-custom\comment\comment-item.php`, `inc\woocommerce\comment\comment.php` `assets\js\modules\comment.js`.
 <br><br><br><br><br>
 
 
