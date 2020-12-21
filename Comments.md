@@ -15,7 +15,7 @@
   - [Recaptcha](#recaptcha)
   - [Fileuploader](#fileuploader)
   - [Ajax load comments](#ajax-load-comments)
-  - [Ajax load comment image modal](#ajax-load-comments)
+  - [Ajax load comment image modal](#ajax-load-comment-image-modal)
 - [Code](#code)
 ***
 <br>
