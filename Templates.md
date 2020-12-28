@@ -19,7 +19,9 @@
    ```
 2. Theme contain custom tempaltes for **home, archive, single**.  
 3. **Account/cart/checkout** are not ovverrided, they are styled using css (and a bit js to add css classes) because usually these pages very similar and *it's not easy* to get raw data and *to maintain*  (due so much logic present on checkout for example).
-4. There is next structure of templates:
+
+
+## Code
    * **folder `templates`** contains page templates, except is `page.php` (default page template) & `index.php` (used by default for frontpage) - both are default templates and must be at root
    * **folder `woocommerce`** contain woocommerce overrides: some templates slightly changed like `woocommerce\product-searchform.php`, but some is in fact 100% custom template like `woocommerce\single-product.php`
    * **folder `woocommerce-custom`** contain custom template's files for woocommerce
