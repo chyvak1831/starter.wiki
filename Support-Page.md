@@ -1,4 +1,4 @@
-Starter provide easy way for create simple info pages (like faq, shipping info etc.) **with separately navigation** - only two steps:
+Starter provides easy way for create simple info pages (like faq, shipping info etc.) **with separately navigation** - only two steps:
 1. Create page using **"Support page" template**.
     <details><summary>Show details</summary>
      <img src="https://github.com/chyvak1831/starter_img/blob/master/supportpage01.jpg?raw=true" alt="Create Support page">
