@@ -27,6 +27,6 @@ Create page firstly using template 'Home' and then select as static page.
 
 ## Code
 * ACF: `Home`
-* css: `pages/_home.scss`
-* js: `home_page.js`
-* tpl: `index.php` and `templates/page-home.php`
+* css: `assets\scss\theme\pages\_home.scss`
+* js: `assets\js\modules\home_page.js`
+* tpl: `index.php` and `templates\page-home.php`
