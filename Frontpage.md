@@ -5,11 +5,7 @@
     </details>
 
 2. You can to setup static page as homepage, **Starter has custom template** `templates\page-home.php` specially for that.  
-Create page firstly using template 'Home' and then select as static page.
-    <details><summary>Show details</summary>
-     <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage02.jpg?raw=true" alt="Homepage custom template">
-    </details>
-
+Create page firstly using template 'Home'.  
     Custom template has two features:   
    1. **Fullwidth-container carousel**.  
    You can to setup desktop only image and it will be used for all screens, but _usually aspect ratio of fullwidth-container carousel for desktop looks bad on mobile_ (due devices has too different screen aspect ratio) - so optionally you **can to setup different images for tablet/mobile**.  
@@ -19,11 +15,15 @@ Create page firstly using template 'Home' and then select as static page.
        <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage03.jpg?raw=true" alt="Homepage custom template - fullwidth-container carousel">
       </details>
 
-   2. **Product collections.**  
-   Starter home template allows to create product collections with title which displays as carousels.
+   2. **Product featured lists.**  
+   Starter home template allows to create product featured list with title which displays as carousels.
       <details><summary>Show details</summary>
        <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage04.jpg?raw=true" alt="Homepage custom template - collections">
       </details>
+    When page created - setup it as static page.
+    <details><summary>Show details</summary>
+     <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage02.jpg?raw=true" alt="Homepage custom template">
+    </details>
 
 ## Code
 * ACF: `Home`
