@@ -16,6 +16,6 @@ _On front you'll get this_:
 <br>
 
 
-## Code
+### Code
 * css: `assets\scss\theme\pages\_support.scss`
 * tpl: `templates\page-support.php`
