@@ -1,7 +1,7 @@
 ### Decor graphics
 For decor elements uses **svg image spritesheet** `assets\svg-icons.svg` via `starter_get_svg` function.  
 File `assets\svg-icons.svg` loads via XHR (XmlHttpRequest - i.e. pure 'ajax') in `footer.php` to make it cacheable.  
-Primary used [bootstrap icons](https://icons.getbootstrap.com/)
+By default Starter uses [bootstrap icons](https://icons.getbootstrap.com/).
 #### How to use
 ```php
 <?php echo starter_get_svg( array( 'icon' => 'bi-pen' ) ); ?>
