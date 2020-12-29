@@ -20,7 +20,7 @@ It output inline svg which displays in the same high quality on screen with any 
 
 
 ### Content images
-Optimized and converted **to webp** by [EWWW Image Optimizer plugin](#user-content--requirements). Each **image slices by each 200px** (200px, 400px, 600px etc) for deliver **best image sizes** for each device.  
+Optimized and converted **to webp** by [EWWW Image Optimizer plugin](https://wordpress.org/plugins/ewww-image-optimizer/). Each **image slices by each 200px** (200px, 400px, 600px etc) for deliver **best image sizes** for each device.  
 
 *If you are not familiar with **image srcset and sizes attributes** it could be complicated to understand fast, but in fact it's very easy to use in Starter theme - you can to see below `Add image video example` firstly.*
 
