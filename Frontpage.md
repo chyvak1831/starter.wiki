@@ -25,7 +25,7 @@ Create page firstly using template 'Home'.
      <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage02.jpg?raw=true" alt="Homepage custom template">
     </details>
 
-## Code
+### Code
 * ACF: `Home`
 * css: `assets\scss\theme\pages\_home.scss`
 * js: `assets\js\modules\home_page.js`
