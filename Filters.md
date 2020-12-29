@@ -24,7 +24,7 @@ To filter class fork `inc\woocommerce\filter\class-wc-widget-layered-nav.php` ad
 #### How to use
 1. Open any attribute
 2. Add color
-<details><summary><strong>Color filter GIF example</strong></summary>
+<details><summary><strong>Color filter video example</strong></summary>
   <a target="_blank" href="https://youtu.be/16FIzPfUWuc"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/filter_color.jpg?raw=true" alt="Filter: color"></a>
 </details>
 
@@ -36,7 +36,7 @@ To filter class fork `inc\woocommerce\filterclass-wc-widget-layered-nav.php` add
 ### Frontend filter logic 💭
 Default woo uses for filter links: by each click page reloads with new query string in URL.  
 Starter **uses fork of default woo filters** `inc\woocommerce\filterclass-wc-widget-layered-nav.php` where link logic replaced into checkboxes: by each click filter only getting select status (checkbox checked or unchecked) without page reloading, i.e. **in fact filters are collects via js** `assets\js\modules\filters.js`. When user selected filters - he can submit form and page reloads.
-<details><summary><strong>Frontend filter logic GIF example</strong></summary>
+<details><summary><strong>Frontend filter logic video example</strong></summary>
   <a target="_blank" href="https://www.youtube.com/watch?v=_yZQi3x_vzk"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/filter_demonstration.jpg?raw=true" alt="Filter: frontend logic"></a>
 </details>
 
