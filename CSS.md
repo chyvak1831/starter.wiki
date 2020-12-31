@@ -8,4 +8,4 @@ File `assets\scss\wp_admin.scss` contain *css which loads to WordPress admin*.
    * to avoid render-blocking CSS each `rel='stylesheet'` replaced into `rel='preload'` (file `functions.php` function `starter_css_loader_tag`). As result there is [FOUC](https://en.wikipedia.org/wiki/Flash_of_unstyled_content) - so it's required to have *critical CSS*.
    * critical CSS generates by gulp using npm [Critical](https://www.npmjs.com/package/critical), all files listed into `config.js array criticalSrcPages`. 
    * critical injects via function `starter_critical_css_to_wp_head` file `functions.php`.  
-   * it's require to open file `config.js` and replace each `yourdomain` into your local domain; `URLtosinglepage` should be replaced into URL to one of your single page. Add more pages to `config.js array criticalSrcPages` if you need.
+   * it's require to open file `config.js` and replace each `yourdomain` into your local domain. Add more pages to `config.js array criticalSrcPages` if you need.
