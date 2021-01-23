@@ -173,19 +173,6 @@ Files:
 <br><br>
 
 
-### Recaptcha
-<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/11.jpg?raw=true" alt="Comment - Recaptcha">
-
-Block sending comment without passing a recatpcha. Please notice: recaptcha loads lazyload when user starts to interact with form for avoid influence on pagespeed. Please notice: **recaptcha REQUIRE** google keys, they can be setup at `/wp-admin/customize.php` -> WooCommerce -> Google recaptcha keys.
-Files:
- * `inc\recaptcha.php`
- * `inc\woocommerce\comment\comment-backend.php`
- * `inc\woocommerce\comment\comment-customizer.php`
- * `woocommerce-custom\comment\comment-form.php`
- * `assets\js\modules\comment.js` - those files related directly to comment, but in additionally **it's require general recaptcha files** which located at: `inc\recaptcha.php`, `assets\js\modules\recaptcha.js`.
-<br><br>
-
-
 ### Fileuploader
 <img src="https://github.com/chyvak1831/starter_img/blob/master/comment/12.jpg?raw=true" alt="Comment - File">
 
