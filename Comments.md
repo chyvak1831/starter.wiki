@@ -12,7 +12,6 @@
   - [Extended rating](#extended-rating)
   - [Low-rating popup](#low-rating-popup)
   - ["Privacy Policy" checkbox](#privacy-policy-checkbox)
-  - [Recaptcha](#recaptcha)
   - [Fileuploader](#fileuploader)
   - [Ajax load comments](#ajax-load-comments)
   - [Ajax load comment image modal](#ajax-load-comment-image-modal)
