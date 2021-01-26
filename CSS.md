@@ -6,8 +6,7 @@ In file `assets\scss\plugins.scss` you can to comment **unused bootstrap css mod
 File `assets\scss\wp_admin.scss` contain *css which loads to WordPress admin*.
 3. **Critical CSS** and **preload**:
    * to avoid render-blocking CSS each `rel='stylesheet'` replaced into `rel='preload'`. As a result there is [FOUC](https://en.wikipedia.org/wiki/Flash_of_unstyled_content) - so it's required to have *critical CSS*.
-   * critical CSS generates by gulp using npm [Critical](https://www.npmjs.com/package/critical), all files listed into `config.js array criticalSrcPages`.
-   * it's require to open file `config.js` and replace each `yourdomain` into your local domain. Add more pages to `config.js array criticalSrcPages` if you need.
+   * critical CSS generates by gulp using npm [Critical](https://www.npmjs.com/package/critical), all files listed into `config.js array criticalSrcPages`. It's require to open file `config.js` and replace each `yourdomain` into your local domain. Add more pages to `config.js array criticalSrcPages` if you need.
 <br><br><br>
 
 
