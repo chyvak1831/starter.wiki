@@ -1,7 +1,7 @@
 Starter uses recaptcha v2.  
 Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Google recaptcha keys`. 
 
-Please notice: **recaptcha loads lazyload** when user starts to interact with form for avoid influence on pagespeed.
+Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
 <br><br><br>
 
 
