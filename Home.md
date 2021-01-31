@@ -1,1 +1,1 @@
-Welcome to the starter wiki!
+## Welcome to the starter documentation!
