@@ -8,7 +8,7 @@
 Create page firstly using template 'Home'.  
     Custom template has two features:   
    1. **Fullwidth-container carousel**.  
-   You can to setup desktop only image and it will be used for all screens, but _usually aspect ratio of fullwidth-container carousel for desktop looks bad on mobile_ (due devices has too different screen aspect ratio) - so optionally you **can to setup different images for tablet/mobile**.  
+   You can to setup desktop only image and it will be used for all screens, but _usually aspect ratio of fullwidth-container carousel for desktop looks bad on mobile_ (due devices has too different screen aspect ratio) - so optionally you **can setup different images for tablet/mobile**.  
    _Best aspect ratio_ tip for each device provided.  
    Also optionally you can to _setup link for each slide_.
       <details><summary>Show details</summary>
