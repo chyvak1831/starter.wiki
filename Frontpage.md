@@ -24,6 +24,9 @@ Create page firstly using template 'Home'.
     <details><summary>Show details</summary>
      <img src="https://github.com/chyvak1831/starter_img/blob/master/homepage02.jpg?raw=true" alt="Homepage custom template">
     </details>
+<br>
+
+
 
 ### Code
 * ACF: `Home`
