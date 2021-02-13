@@ -7,12 +7,17 @@ By default used 'Open Sans' font family.
 <details><summary><strong>Fonts video example</strong></summary>
   <a target="_blank" href="https://www.youtube.com/watch?v=jorV6HvEpbQ"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/fonts.jpg?raw=true" alt="Fonts"></a>
 </details>
+<br>
+
+
 
 ### Benefits:  
-✓ add any google font family so fast & easy  
-✓ use any google font family in WYSIWYG. All fonts displays correctly in WYSIWYG.  
-✓ use any font-weight! For example 'Open Sans' with font-weight: 100 displays in admin 'Open Sans Light'
-<br>
+✓ add **any google font family** so fast & easy  
+✓ use any google font family in **WYSIWYG**. All fonts displays correctly in WYSIWYG.  
+✓ use **any font-weight**! For example 'Open Sans' with font-weight: 100 displays in admin 'Open Sans Light'
+<br><br>
+
+
 
 ### Code
 Whole code placed into file ```inc\tiny-mce-advanced.php``` comment "Google fonts feature"
