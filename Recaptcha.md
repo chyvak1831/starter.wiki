@@ -23,7 +23,7 @@ Also you can to **add markup via wordpress actions** (like it done for login/reg
 
 
 ### Code
- * logic: `inc\recaptcha.php` - recaptcha function, customizer, login/register/lostpassword markup and backend validation
+ * logic: `inc\recaptcha.php` - recaptcha function, customizer, **login/register/lostpassword markup and backend validation**
  * js: `assets\js\modules\recaptcha.js` - load recaptcha on click, render, front validation
 
 #### Comment
