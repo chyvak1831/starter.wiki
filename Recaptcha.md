@@ -1,7 +1,9 @@
 ### Overall
 Starter uses recaptcha v2.  
-Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Recaptcha`. 
-<img src="https://github.com/chyvak1831/starter_img/blob/master/recaptcha.jpg?raw=true" alt="Recaptcha"> 
+Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Recaptcha`.
+<details><summary>Show screenshot</summary>
+ <img src="https://github.com/chyvak1831/starter_img/blob/master/recaptcha.jpg?raw=true" alt="Recaptcha">
+</details>
 Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
 <br><br><br>
 
