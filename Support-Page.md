@@ -9,11 +9,13 @@ Starter provides easy way for create simple info pages (like faq, shipping info 
     </details>
 
 
+
 _On front you'll get this_:
     <details><summary>Show screenshot</summary>
      <img src="https://github.com/chyvak1831/starter_img/blob/master/supportpage03.jpg?raw=true" alt="Support page example">
     </details>
 <br>
+
 
 
 ### Code
