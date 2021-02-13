@@ -1,36 +1,29 @@
+### Overall
 Starter uses recaptcha v2.  
-Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Google recaptcha keys`. 
-
+Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Recaptcha`. 
+<img src="https://github.com/chyvak1831/starter_img/blob/master/recaptcha.jpg?raw=true" alt="Recaptcha"> 
 Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
 <br><br><br>
 
 
 
 ### How to add recaptcha  
-Frontend of recaptcha is universal for all forms.  
-1. Add recaptcha minimum required markup:
+**Frontend of recaptcha** is universal for all forms, just add these 3 lines of markup:
 ```php
+<input type="hidden" class="js_recaptcha_input">
 <div class="g-recaptcha" data-callback="recaptchaCallback" data-recaptchapublickey="<?php echo esc_attr( get_theme_mod( 'public_recaptcha_key' ) ); ?>"></div>
 <div class="invalid-feedback"><?php esc_html_e( 'This field is required.', 'starter' ); ?></div>
-```   
-2. Add class `js_form_with_recaptcha` to parent of repcatcha (which you added just above).
-<br><br><br>
-
-
-
-### Recaptcha for comment form
-<img src="https://github.com/chyvak1831/starter_img/blob/master/comment/11.jpg?raw=true" alt="Comment - Recaptcha"> 
-
-Block sending comment without passing a recaptcha.  
+```
+**Backend validation of recaptcha** is different for each form, below listed files of backend validation (logic files) for **comment, login/register/lostpassword pages** in Starter.
 <br><br><br>
 
 
 
 ### Code
- * logic: `inc\recaptcha.php`
- * js: `assets\js\modules\recaptcha.js`.
+ * logic: `inc\recaptcha.php` - recaptcha function, customizer, login/register/lostpassword markup and backend validation
+ * js: `assets\js\modules\recaptcha.js` - load recaptcha on click, render, front validation
 
-#### Comment code
- * logic: `inc\woocommerce\comment\comment-backend.php`
- * tpl: `woocommerce-custom\comment\comment-form.php`
- * js: `assets\js\modules\comment.js`
+#### Comment
+ * logic: `inc\woocommerce\comment\comment-backend.php` - backend validation of recaptcha
+ * tpl: `woocommerce-custom\comment\comment-form.php` - recaptcha markup
+ * js: `assets\js\modules\comment.js` - add class is-invalid when recaptcha invalid (when came from backend) and reset recaptcha
