@@ -10,12 +10,13 @@ Please notice: **recaptcha loads lazyload** when user starts to interact with fo
 
 
 ### How to add recaptcha  
-**Frontend of recaptcha** is universal for all forms, just add these 3 lines of markup:
+**Frontend of recaptcha** is universal for all forms, just add these 3 lines of markup to your form:
 ```php
 <input type="hidden" class="js_recaptcha_input">
 <div class="g-recaptcha" data-callback="recaptchaCallback" data-recaptchapublickey="<?php echo esc_attr( get_theme_mod( 'public_recaptcha_key' ) ); ?>"></div>
 <div class="invalid-feedback"><?php esc_html_e( 'This field is required.', 'starter' ); ?></div>
 ```
+Also you can to **add markup via wordpress actions** (like it done for login/register/lostpassword in Starter).  
 **Backend validation of recaptcha** is different for each form, below listed files of backend validation (logic files) for **comment, login/register/lostpassword pages** in Starter.
 <br><br><br>
 
