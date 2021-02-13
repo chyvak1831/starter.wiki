@@ -19,6 +19,7 @@
    ```
 2. Theme contain custom tempaltes for **home, archive, single**.  
 3. **Account/cart/checkout** are not ovverrided, they are styled using css (and a bit js to add css classes) because usually these pages very similar and *it's not easy* to get raw data and *to maintain*  (due so much logic present on checkout for example).
+<br>
 
 
 
