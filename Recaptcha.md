@@ -4,13 +4,14 @@ Google recaptcha keys are required and available to setup in `Customizer->WooCom
 <details><summary>Show screenshot</summary>
  <img src="https://github.com/chyvak1831/starter_img/blob/master/recaptcha.jpg?raw=true" alt="Recaptcha">
 </details>
+
 Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
 <br><br><br>
 
 
 
 ### How to add recaptcha  
-**Frontend of recaptcha** is universal for all forms, just add these 3 lines of markup to your form:
+**Frontend of recaptcha** is universal for all forms, just add these **3 lines of markup to each of your form** where you need recaptcha:
 ```php
 <input type="hidden" class="js_recaptcha_input">
 <div class="g-recaptcha" data-callback="recaptchaCallback" data-recaptchapublickey="<?php echo esc_attr( get_theme_mod( 'public_recaptcha_key' ) ); ?>"></div>
