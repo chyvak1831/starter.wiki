@@ -4,6 +4,7 @@ How to work with default woo filter widgets - there are a lot info in internet, 
 <br><br>
 
 
+
 ### Display types 📄〽️〰️
 Fitlers has two custom selects for setup display type on front.
 
@@ -15,8 +16,9 @@ Fitlers has two custom selects for setup display type on front.
 </details>
 
 #### How it works?
-To filter class fork `inc\woocommerce\filter\class-wc-widget-layered-nav.php` added ACF `Filter widget` for dekstop/mobile display types and added required minimum markup for dropdown and collapse. Filter diplay type settings handled via css `assets\scss\theme\woo\_filters.scss`.
+To the filter class fork `inc\woocommerce\filter\class-wc-widget-layered-nav.php` added ACF `Filter widget` for dekstop/mobile display types and added required minimum markup for dropdown and collapse. Filter diplay type settings handled via css `assets\scss\theme\woo\_filters.scss`.
 <br><br><br>
+
 
 
 ### Color filter 🔴⚫🔵
@@ -33,6 +35,7 @@ To filter class fork `inc\woocommerce\filterclass-wc-widget-layered-nav.php` add
 <br><br><br>
 
 
+
 ### Frontend filter logic 💭
 Default woo uses for filter links: by each click page reloads with new query string in URL.  
 Starter **uses fork of default woo filters** `inc\woocommerce\filterclass-wc-widget-layered-nav.php` where link logic replaced into checkboxes: by each click filter only getting select status (checkbox checked or unchecked) without page reloading, i.e. **in fact filters are collects via js** `assets\js\modules\filters.js`. When user selected filters - he can submit form and page reloads.
@@ -42,6 +45,7 @@ Starter **uses fork of default woo filters** `inc\woocommerce\filterclass-wc-wid
 
 In future for filters will be added ajax support so all will works without reloads. 
 <br><br><br>
+
 
 
 ### Code
