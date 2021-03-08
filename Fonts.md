@@ -5,7 +5,7 @@ By default used 'Open Sans' font family.
 2. Copy-paste **embed code** into ```Appearance->Customize->Site Identity```
 3. Add **one** default font-family - used by default for whole site and as default font in wysiwyg editor  
 <details><summary><strong>Fonts video example</strong></summary>
-  <a target="_blank" href="https://www.youtube.com/watch?v=jorV6HvEpbQ"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/fonts.jpg?raw=true" alt="Fonts"></a>
+  <a target="_blank" href="https://www.youtube.com/watch?v=jorV6HvEpbQ"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.jpg" alt="Fonts"></a>
 </details>
 <br>
 

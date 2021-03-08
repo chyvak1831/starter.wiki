@@ -13,7 +13,7 @@ It output inline svg which displays in the same high quality on screen with any 
 </svg>
 ```
 <details><summary><strong>Add bootstrap svg video example</strong></summary>
-  <a href="https://www.youtube.com/watch?v=lP0tq1L6vpg"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/bootstrapsvg.jpg?raw=true" alt="Add bootstrap svg"></a>
+  <a href="https://www.youtube.com/watch?v=lP0tq1L6vpg"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/bootstrapsvg.jpg" alt="Add bootstrap svg"></a>
 </details>
 <br><br>
 
@@ -61,7 +61,7 @@ It output next markup to frontend:
 All images loads with native browser lazyload (attribute `loading="lazy"`).
 <details id="content_img_example"><summary><strong>Add image video example</strong></summary>
   Everything what you need <strong>to provide optimized image size</strong> for specific device - it's to setup <strong>correct sizes attribute</strong>: go through <strong>each breakpoint</strong> and setup image size. Breakpoint depends on your styles, in an example below used default bootstrap => default bootstrap breakpoints.
-  <a href="https://www.youtube.com/watch?v=P0OYqitKIoo"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/addimg.jpg?raw=true" alt="Add image"></a>
+  <a href="https://www.youtube.com/watch?v=P0OYqitKIoo"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/addimg.jpg" alt="Add image"></a>
 </details>
 <br><br>
 

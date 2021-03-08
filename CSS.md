@@ -10,7 +10,7 @@ File `assets\scss\wp_admin.scss` contain *css which loads to WordPress admin*.
 
 It's available to disable critical/preload in `Customizer->Dev functions->CSS optimization` (for example - while you're developing critical could cause problems).
 <details><summary>Show screenshot</summary>
- <img src="https://github.com/chyvak1831/starter_img/blob/master/css_optimization.jpg?raw=true" alt="Customizer - CSS optimization">
+ <img src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/css_optimization.jpg" alt="Customizer - CSS optimization">
 </details>
 <br><br>
 

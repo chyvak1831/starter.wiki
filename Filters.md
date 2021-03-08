@@ -12,7 +12,7 @@ Fitlers has two custom selects for setup display type on front.
 1. Open widgets
 2. Add fitler (or expand existing) and **setup display types** for dekstop and mobile (by default used 'list' type)
 <details id="filter_display_type_example"><summary><strong>Filter display types video example</strong></summary>
-  <a target="_blank" href="https://youtu.be/ZOKN-tieZAY"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/filter_display_type.jpg?raw=true" alt="Filter: display type"></a>
+  <a target="_blank" href="https://youtu.be/ZOKN-tieZAY"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_display_type.jpg" alt="Filter: display type"></a>
 </details>
 
 #### How it works?
@@ -27,7 +27,7 @@ To the filter class fork `inc\woocommerce\filter\class-wc-widget-layered-nav.php
 1. Open any attribute
 2. Add color
 <details><summary><strong>Color filter video example</strong></summary>
-  <a target="_blank" href="https://youtu.be/16FIzPfUWuc"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/filter_color.jpg?raw=true" alt="Filter: color"></a>
+  <a target="_blank" href="https://youtu.be/16FIzPfUWuc"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_color.jpg" alt="Filter: color"></a>
 </details>
 
 #### How it works?
@@ -40,7 +40,7 @@ To filter class fork `inc\woocommerce\filterclass-wc-widget-layered-nav.php` add
 Default woo uses for filter links: by each click page reloads with new query string in URL.  
 Starter **uses fork of default woo filters** `inc\woocommerce\filterclass-wc-widget-layered-nav.php` where link logic replaced into checkboxes: by each click filter only getting select status (checkbox checked or unchecked) without page reloading, i.e. **in fact filters are collects via js** `assets\js\modules\filters.js`. When user selected filters - he can submit form and page reloads.
 <details><summary><strong>Frontend filter logic video example</strong></summary>
-  <a target="_blank" href="https://www.youtube.com/watch?v=_yZQi3x_vzk"><img width="600" src="https://github.com/chyvak1831/starter_img/blob/master/filter_demonstration.jpg?raw=true" alt="Filter: frontend logic"></a>
+  <a target="_blank" href="https://www.youtube.com/watch?v=_yZQi3x_vzk"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_demonstration.jpg" alt="Filter: frontend logic"></a>
 </details>
 
 In future for filters will be added ajax support so all will works without reloads. 

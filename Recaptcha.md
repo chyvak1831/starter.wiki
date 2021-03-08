@@ -2,7 +2,7 @@
 Starter uses recaptcha v2.  
 Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Recaptcha`.
 <details><summary>Show screenshot</summary>
- <img src="https://github.com/chyvak1831/starter_img/blob/master/recaptcha.jpg?raw=true" alt="Recaptcha">
+ <img src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/recaptcha.jpg" alt="Recaptcha">
 </details>
 
 Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
