@@ -4,8 +4,9 @@ By default used 'Open Sans' font family.
 1. Select any **google fonts**
 2. Copy-paste **embed code** into ```Appearance->Customize->Site Identity```
 3. Add **one** default font-family - used by default for whole site and as default font in wysiwyg editor  
-<details><summary><strong>Fonts video example</strong></summary>
-  <a target="_blank" href="https://www.youtube.com/watch?v=jorV6HvEpbQ"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.jpg" alt="Fonts"></a>
+<details><summary><strong>Fonts example</strong></summary>
+	<a href="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.mp4">Download this video example</a>
+	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.jpg" alt="Fonts">
 </details>
 <br>
 

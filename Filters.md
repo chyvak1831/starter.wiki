@@ -11,8 +11,9 @@ Fitlers has two custom selects for setup display type on front.
 #### How to use
 1. Open widgets
 2. Add fitler (or expand existing) and **setup display types** for dekstop and mobile (by default used 'list' type)
-<details id="filter_display_type_example"><summary><strong>Filter display types video example</strong></summary>
-  <a target="_blank" href="https://youtu.be/ZOKN-tieZAY"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_display_type.jpg" alt="Filter: display type"></a>
+<details id="filter_display_type_example"><summary><strong>Filter display types example</strong></summary>
+	<a href="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_display_type.mp4">Download this video example</a>
+	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_display_type.gif" alt="Filter: display type">
 </details>
 
 #### How it works?
@@ -26,8 +27,9 @@ To the filter class fork `inc\woocommerce\filter\class-wc-widget-layered-nav.php
 #### How to use
 1. Open any attribute
 2. Add color
-<details><summary><strong>Color filter video example</strong></summary>
-  <a target="_blank" href="https://youtu.be/16FIzPfUWuc"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_color.jpg" alt="Filter: color"></a>
+<details><summary><strong>Color filter example</strong></summary>
+	<a href="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_color.mp4">Download this video example</a>
+	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_color.gif" alt="Filter: color">
 </details>
 
 #### How it works?
@@ -39,8 +41,9 @@ To filter class fork `inc\woocommerce\filterclass-wc-widget-layered-nav.php` add
 ### Frontend filter logic 💭
 Default woo uses for filter links: by each click page reloads with new query string in URL.  
 Starter **uses fork of default woo filters** `inc\woocommerce\filterclass-wc-widget-layered-nav.php` where link logic replaced into checkboxes: by each click filter only getting select status (checkbox checked or unchecked) without page reloading, i.e. **in fact filters are collects via js** `assets\js\modules\filters.js`. When user selected filters - he can submit form and page reloads.
-<details><summary><strong>Frontend filter logic video example</strong></summary>
-  <a target="_blank" href="https://www.youtube.com/watch?v=_yZQi3x_vzk"><img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_demonstration.jpg" alt="Filter: frontend logic"></a>
+<details><summary><strong>Frontend filter logic example</strong></summary>
+	<a href="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_demonstration.mp4">Download this video example</a>
+	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_demonstration.gif" alt="Filter: frontend logic">
 </details>
 
 In future for filters will be added ajax support so all will works without reloads. 
