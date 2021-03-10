@@ -6,7 +6,7 @@ By default used 'Open Sans' font family.
 3. Add **one** default font-family - used by default for whole site and as default font in wysiwyg editor  
 <details><summary><strong>Fonts example</strong></summary>
 	<a href="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.mp4">Download this video example</a><br>
-	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.jpg" alt="Fonts">
+	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/fonts.gif" alt="Fonts">
 </details>
 <br>
 
