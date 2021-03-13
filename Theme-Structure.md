@@ -4,9 +4,9 @@ themes/starter/   # → Root of Starter theme
 │   ├── js/                                 # → Scripts
 │   │   ├── blueimp/                        # → Fileuploader plugin
 │   │   ├── modules/                        # → Custom script sources
+│   │   │   ├── archive.js                  # → Filter/pagination ajax scripts
 │   │   │   ├── comment.js                  # → Script for comments
 │   │   │   ├── common.js                   # → Different common functions
-│   │   │   ├── filters.js                  # → Filter scripts (archive page)
 │   │   │   ├── home_page.js                # → Custom homepage tpl scripts
 │   │   │   ├── menus.js                    # → Menus prototyping scripts
 │   │   │   ├── product_hover.js            # → Display image on product hover
@@ -65,9 +65,7 @@ themes/starter/   # → Root of Starter theme
 │   │   │   ├── comment-backend.php         # → Comment logic
 │   │   │   ├── comment-customizer.php      # → Customizer comment settings
 │   │   │   └── comment.php                 # → Comment functions
-│   │   ├── filter/                         # → Filter
-│   │   │   ├── class-wc-widget-layered-nav.php # → Fork of default Widget filter
-│   │   │   └── filter.php                  # → Filter functions
+│   │   ├── filter.php                      # → Filter functions
 │   │   ├── upsell-related.php              # → Upsell-related product
 │   │   └── woocommerce.php                 # → Woo functions
 │   ├── assets.php                          # → Manage assets
