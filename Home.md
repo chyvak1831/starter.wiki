@@ -1,3 +1,7 @@
-## Welcome to the starter documentation!
+## Welcome to the **latest** starter documentation!
 
-At the right side (or below if you're from mobile) you can find separately pages of the latest documentation 👉
+**Latest** documentation 👉
+<br><br>
+
+Documentation for **older** versions:
+* [v1.1.0](https://starter.rsdev.in/doc.html?v1.1.0#Home)
