@@ -6,7 +6,7 @@ How to work with default woo filter widgets - there are a lot info in internet, 
 
 
 ### Ajax 💭
-Starter allows to enable ajax for sort/filter and pagination!
+Starter allows to enable **ajax for sort/filter and pagination without plugins**!  
 By default this feature disabled, can be enabled into customizer.
 <details><summary><strong>Where to enable ajax for sort/filter & pagination</strong></summary>
 	<img width="600" src="https://raw.githubusercontent.com/wiki/chyvak1831/starter/screenshots/filter/filter_ajax.jpg" alt="Filter: Ajax">
