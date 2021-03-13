@@ -14,7 +14,6 @@
 </head>
 <body>
 
-
 	<div class="container">
 		<h1 class="mb-4">Starter Archive Documentation</h1>
 		<div class="row">
@@ -22,8 +21,6 @@
 			<div class="col-md-3 js_wrap_navigation"></div>
 		</div>
 	</div>
-
-
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
@@ -37,14 +34,13 @@
 			url: 'https://raw.githubusercontent.com/wiki/chyvak1831/starter/archive/' + location.search.slice(1) + '/navigation.html',
 			success: function ( data ) {
 				$( '.js_wrap_navigation' ).html( data );
-				$( '.js_wrap_navigation a[href="#Home"]' ).click();
+				$( '.js_wrap_navigation a[href="' + location.hash + '"]' ).click();
 			}
 		})
 		// END load navigation
 
 		// load page by click
 		$( document ).on( 'click', '.js_wrap_navigation a', function( e ) {
-			e.preventDefault();
 			$( '.js_wrap_navigation a' ).removeClass( 'active' );
 			$( this ).addClass( 'active' );
 			var url = 'https://raw.githubusercontent.com/wiki/chyvak1831/starter/archive/' + location.search.slice(1) + '/' + $( this).attr( 'href' ).slice(1) + '.html'
