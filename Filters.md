@@ -30,7 +30,7 @@ Fitlers has two custom selects for setup display type on front.
 </details>
 
 #### How it works?
-Customized filter markup in file `inc\filter.php`: added ACF `Filter widget` for dekstop/mobile display types and added required minimum markup for dropdown and collapse. Filter diplay type settings handled via css `assets\scss\theme\woo\_filters.scss`.
+Filter markup is customized in file `inc\filter.php`: added ACF `Filter widget` for dekstop/mobile display types and added required minimum markup for dropdown and collapse. Filter diplay type settings handled via css `assets\scss\theme\woo\_filters.scss`.
 <br><br><br>
 
 
@@ -46,7 +46,7 @@ Customized filter markup in file `inc\filter.php`: added ACF `Filter widget` for
 </details>
 
 #### How it works?
-Customized filter markup in file `inc\filter.php`: added ACF `Color taxonomy` and required minimum markup. Styled in file `assets\scss\theme\woo\_filters.scss`.
+Filter markup is customized in file `inc\filter.php`: added ACF `Color taxonomy` and required minimum markup. Styled in file `assets\scss\theme\woo\_filters.scss`.
 <br><br><br>
 
 

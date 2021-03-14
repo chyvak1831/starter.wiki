@@ -9,7 +9,6 @@ themes/starter/   # → Root of Starter theme
 │   │   │   ├── common.js                   # → Different common functions
 │   │   │   ├── home_page.js                # → Custom homepage tpl scripts
 │   │   │   ├── menus.js                    # → Menus prototyping scripts
-│   │   │   ├── product_hover.js            # → Display image on product hover
 │   │   │   ├── recaptcha.js                # → Recaptcha
 │   │   │   └── single_product.js           # → Single product page functions
 │   │   ├── iosPreloadFix.js                # → Bugfix for replace 'preload' into 'stylesheet' in <link>
@@ -69,7 +68,7 @@ themes/starter/   # → Root of Starter theme
 │   │   ├── upsell-related.php              # → Upsell-related product
 │   │   └── woocommerce.php                 # → Woo functions
 │   ├── assets.php                          # → Manage assets
-│   ├── dev.php                             # → Enable/disable css/img optimization
+│   ├── customizer.php                      # → Customizer features
 │   ├── image.php                           # → Image functions
 │   ├── menu.php                            # → Menu functions
 │   ├── recaptcha.php                       # → Google recaptcha
@@ -80,7 +79,8 @@ themes/starter/   # → Root of Starter theme
 │   └── page-support.php                    # → Support page template
 ├── woocommerce/                            # → WooCommerce/TI wishlist ovveride templates
 │   ├── loop/                               # → Loop
-│   │       └── add-to-cart                 # → Add to cart
+│   │       ├── add-to-cart                 # → Add to cart
+│   │       └── orderby.php                 # → Orderby
 │   ├── single-product/                     # → Single product
 │   │   │   ├── add-to-cart/                # → Add to cart
 │   │   │   |   └── variation-add-to-cart-button.php  # → Variation
