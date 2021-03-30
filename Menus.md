@@ -19,7 +19,7 @@ II) Add image and icons:
   <details><summary><strong>Load svg to Media common issue</strong></summary>
     If you sees this error 1 (on screenshot) while uploading svg into Media
     <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v1.2.0/screenshots/svg_error.jpg" alt="Add svg problem">
-   it means that svg is invalid. In most cases in svg file missing such first line 2 (on screenshot). Due svg is xml WordPress require xml declaration.
+   it means that svg is invalid. In most cases in svg file missing such first line (see number 2 on screenshot). Due svg is xml WordPress require xml declaration.
   </details>
 <br>
 
