@@ -1,9 +1,12 @@
 Styles orginized by **scss**, there is postCSS **autoprefixer** - so please **forgot about prefixes**.
-1. **Plugins** downloads via npm, listed in file `package.json` in object `dependencies`.  
-**All styles** listed in file `assets\scss\starter.scss`: firstly included **bootstrap modules** (used import bootstrap by "Option B: Include parts of Bootstrap" - [see](https://getbootstrap.com/docs/5.0/customize/sass/#importing)) please notice unused bootstrap modules just commented, then included **plugin styles** from `./node_modules`, last is **custom styles** from folder `assets\scss\theme`.  
-Generated CSS outputs in `assets\css\starter.css`.
+1. **All styles** listed in file `assets\scss\starter.scss`:
+    * firstly included **bootstrap modules** (used import bootstrap by "Option B: Include parts of Bootstrap" - [see](https://getbootstrap.com/docs/5.0/customize/sass/#importing)) please notice unused bootstrap modules just commented
+    * then included **plugin styles** from `./node_modules` (listed in `package.json` in object `dependencies`)
+    * last is **custom styles** from folder `assets\scss\theme`.  
 
+Generated CSS outputs in `assets\css\starter.css`.  
 File `assets\scss\wp_admin.scss` contain *css which loads to WordPress admin*.
+
 
 2. **Critical CSS** and **preload**:
    * to avoid render-blocking CSS each `rel='stylesheet'` replaced into `rel='preload'`. As a result there is [FOUC](https://en.wikipedia.org/wiki/Flash_of_unstyled_content) - so it's required to have *critical CSS*.
