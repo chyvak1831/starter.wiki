@@ -26,3 +26,4 @@ It's available to disable critical/preload in `Customizer->Starter Theme->CSS` (
 * php:
      * `inc\assets.php`
      * `inc\customizer.php` - customizer
+     * `inc\tiny-mce-advanced.php` - bootstrap var `--bs-body-font-family` for enable google font from [customizer](https://github.com/chyvak1831/starter/wiki/Fonts) as default
