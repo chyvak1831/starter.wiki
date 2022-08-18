@@ -1,5 +1,5 @@
 Starter uses recaptcha v2.  
-Google recaptcha keys are required and available to setup in `Customizer->->Recaptcha`.
+Google recaptcha keys are required and available to setup in `Customizer->Recaptcha`.
 <details><summary>Show screenshot</summary>
  <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/recaptcha/since2.0.0/recaptcha.jpg" alt="Recaptcha">
 </details>
@@ -22,7 +22,8 @@ The same can be done using function `starter_recaptcha_markup()` from file `inc\
 
 
 ### WooCommerce
-Markup and run validation recaptcha function added for woocommerce pages login/register/lostpassword in file `inc\woocommerce\woocommerce.php`.
+Recaptcha markup for woocommerce review added in file `woocommerce-custom\comment\comment-form.php`.  
+Recaptcha markup and run validation function added for woocommerce pages login/register/lostpassword in file `inc\woocommerce\woocommerce.php`.
 <br><br><br>
 
 
