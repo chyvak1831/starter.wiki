@@ -51,3 +51,9 @@ V) Add mobile menu.
   <a href="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/menu/menu_mobile.mp4">Download this video example</a><br>
   <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/menu/menu_mobile.gif" alt="Mobile Menu">
 </details>
+
+
+
+### Code
+* css: `assets\scss\theme\snippets\_menus.scss`
+* js: `assets\js\modules\wp\menus.js`
