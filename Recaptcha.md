@@ -1,5 +1,5 @@
 Starter uses recaptcha v2.  
-Google recaptcha keys are required and available to setup in `Customizer->->Recaptcha`.
+Google recaptcha keys are required and available to setup in `Customizer->Recaptcha`.
 <details><summary>Show screenshot</summary>
  <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/recaptcha/since2.0.0/recaptcha.jpg" alt="Recaptcha">
 </details>
