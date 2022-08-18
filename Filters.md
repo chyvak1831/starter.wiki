@@ -1,3 +1,5 @@
+**WooCommerce only features**.
+
 **Default woo filters** extended by custom cool features.  
 Widget area for add filters to archive is **'Archive product'**.  
 How to work with default woo filter widgets - there are a lot info in internet, for example official docs https://docs.woocommerce.com/document/woocommerce-widgets/.
@@ -6,7 +8,7 @@ How to work with default woo filter widgets - there are a lot info in internet, 
 
 
 ### Ajax 💭
-Starter allows to enable **ajax for pagination and sort/filter (woo only) without plugins**!  
+Starter allows to enable **ajax for sort/filter and pagination without plugins**!  
 By default this feature disabled, can be enabled into customizer.
 <details><summary><strong>Where to enable ajax for sort/filter & pagination</strong></summary>
 	<img width="600" src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/filter/since2.0.0/filter_ajax.jpg" alt="Filter: Ajax">
