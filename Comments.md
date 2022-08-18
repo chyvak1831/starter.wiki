@@ -8,15 +8,16 @@
   - [Enable reviews](#enable-reviews)
   - [Product ratings](#product-ratings)
   - [Single product page](#single-product-page)
-- [Custom features](#custom-features)
-  - [Extended rating](#extended-rating)
-  - [Low-rating popup](#low-rating-popup)
+- [Custom WordPress Discussion feature](#custom-wordpress-discussion-feature)
   - ["Privacy Policy" checkbox](#privacy-policy-checkbox)
   - [Fileuploader](#fileuploader)
   - [Ajax load comments](#ajax-load-comments)
   - [Ajax load comment image modal](#ajax-load-comment-image-modal)
   - [Ajax send comment](#ajax-send-comment)
   - [Validation](#validation)
+- [Custom WooCommerce Reviews feature](#custom-woocommerce-reviews-feature)
+  - [Extended rating](#extended-rating)
+  - [Low-rating popup](#low-rating-popup)
 - [Code](#code)
 ***
 <br>
@@ -140,41 +141,8 @@ Files:
 
 
 
-# Custom features
-Comments extended by a few _cool_ features, each can be enabled/disabled in customizer `/wp-admin/customize.php` -> Starter Theme -> Comments.
-
-### Extended rating
-(woocommerce only feature)
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/08.jpg" alt="Comment - Extended rating">
-
-Extend default rating up to 3 separate ratings.  
-**Default rating**: available to change by changing value in inputs `.js_rating_input` (`woocommerce-custom\comment\comment-form.php`).  
-**Star item width**: because rating calculates by js - _it's require to know the width of each star_, by default it's 22px. If you need to change star item width - it's **require to update attribute** `data-elem_width="22"` (`woocommerce-custom\comment\comment-form.php`) for correct rating functional.  
-Files:
- * ACF `Comment additional fields`
- * `assets\js\modules\woo\review.js`
- * `assets\scss\theme\woo\_rating.scss`
- * `assets\scss\theme\woo\_review.scss`
- * `inc\comment\comment-backend.php`
- * `inc\woocommerce\woocommerce-customizer.php`
- * `woocommerce-custom\comment\comment-form.php`
- * `woocommerce-custom\comment\comment-item.php`
- * `woocommerce-custom\global\rating.php`
-<br><br>
-
-
-### Low-rating popup
-(woocommerce only feature)
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/09.jpg" alt="Comment - Low-rating popup">
-
-Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute `data-minimum_rating="4"`, `woocommerce-custom\comment\comment-form.php`).  
-Files:
- * `assets\js\modules\woo\review.js`
- * `assets\js\modules\wp\comment\comment.js`
- * `assets\scss\theme\woo\_review.scss`
- * `inc\woocommerce\woocommerce-customizer.php`
- * `woocommerce-custom\comment\comment-form.php`
-<br><br>
+# Custom WordPress Discussion feature
+WordPress Discussion feature extended by a few _cool_ features, each can be enabled/disabled in customizer `/wp-admin/customize.php` -> Starter Theme -> Comments.
 
 
 ### "Privacy Policy" checkbox
@@ -246,6 +214,45 @@ Files:
  * `assets\js\modules\wp\comment\comment.js`
  * `inc\comment\comment-backend.php`
 <br><br><br><br><br>
+
+
+
+
+# Custom WooCommerce Reviews feature
+WooCommerce Reviews feature extended by a few _cool_ features, each can be enabled/disabled in customizer `/wp-admin/customize.php` -> Starter Theme -> Comments.
+
+### Extended rating
+(woocommerce only feature)
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/08.jpg" alt="Comment - Extended rating">
+
+Extend default rating up to 3 separate ratings.  
+**Default rating**: available to change by changing value in inputs `.js_rating_input` (`woocommerce-custom\comment\comment-form.php`).  
+**Star item width**: because rating calculates by js - _it's require to know the width of each star_, by default it's 22px. If you need to change star item width - it's **require to update attribute** `data-elem_width="22"` (`woocommerce-custom\comment\comment-form.php`) for correct rating functional.  
+Files:
+ * ACF `Comment additional fields`
+ * `assets\js\modules\woo\review.js`
+ * `assets\scss\theme\woo\_rating.scss`
+ * `assets\scss\theme\woo\_review.scss`
+ * `inc\comment\comment-backend.php`
+ * `inc\woocommerce\woocommerce-customizer.php`
+ * `woocommerce-custom\comment\comment-form.php`
+ * `woocommerce-custom\comment\comment-item.php`
+ * `woocommerce-custom\global\rating.php`
+<br><br>
+
+
+### Low-rating popup
+(woocommerce only feature)
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/09.jpg" alt="Comment - Low-rating popup">
+
+Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute `data-minimum_rating="4"`, `woocommerce-custom\comment\comment-form.php`).  
+Files:
+ * `assets\js\modules\woo\review.js`
+ * `assets\js\modules\wp\comment\comment.js`
+ * `assets\scss\theme\woo\_review.scss`
+ * `inc\woocommerce\woocommerce-customizer.php`
+ * `woocommerce-custom\comment\comment-form.php`
+<br><br>
 
 
 
