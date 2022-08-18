@@ -1,8 +1,7 @@
-### Overall
 Starter uses recaptcha v2.  
-Google recaptcha keys are required and available to setup in `Customizer->WooCommerce->Recaptcha`.
+Google recaptcha keys are required and available to setup in `Customizer->->Recaptcha`.
 <details><summary>Show screenshot</summary>
- <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v1.2.0/screenshots/recaptcha.jpg" alt="Recaptcha">
+ <img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/recaptcha/since2.0.0/recaptcha.jpg" alt="Recaptcha">
 </details>
 
 Please notice: **recaptcha loads lazyload** when user starts to interact with form (for avoid influence on pagespeed).
@@ -11,23 +10,29 @@ Please notice: **recaptcha loads lazyload** when user starts to interact with fo
 
 
 ### How to add recaptcha  
-**Frontend of recaptcha** is universal for all forms, just add these **3 lines of markup to each of your form** where you need recaptcha:
+**Frontend of recaptcha** is universal for all forms, just add these **2 lines of markup to each of your form** where you need recaptcha:
 ```php
-<input type="hidden" class="js_recaptcha_input">
-<div class="g-recaptcha" data-callback="recaptchaCallback" data-recaptchapublickey="<?php echo esc_attr( get_theme_mod( 'public_recaptcha_key' ) ); ?>"></div>
+<div class="g-recaptcha" data-g_recaptcha data-callback="starterRecaptchaCallback" data-recaptcha_public_key="<?php echo esc_attr( get_theme_mod( 'public_recaptcha_key' ) ); ?>"></div>
 <div class="invalid-feedback"><?php esc_html_e( 'This field is required.', 'starter' ); ?></div>
 ```
-Also you can to **add markup via wordpress actions** (like it done for login/register/lostpassword in Starter).  
-**Backend validation of recaptcha** is different for each form, below listed files of backend validation (logic files) for **comment, login/register/lostpassword pages** in Starter.
+The same can be done using function `starter_recaptcha_markup()` from file `inc\recaptcha.php`.  
+**Backend validation of recaptcha** is located into file `inc\recaptcha.php`.
+<br><br><br>
+
+
+
+### WooCommerce
+Markup and run validation recaptcha function added for woocommerce pages login/register/lostpassword in file `inc\woocommerce\woocommerce.php`.
 <br><br><br>
 
 
 
 ### Code
- * logic: `inc\recaptcha.php` - recaptcha function, customizer, **login/register/lostpassword markup and backend validation**
- * js: `assets\js\modules\recaptcha.js` - load recaptcha on click, render, front validation
+ * js: `assets\js\modules\wp\recaptcha.js` - load recaptcha on click, render, front validation
+ * logic: `inc\recaptcha.php` - backend validation function of recaptcha
+ * tpl: `templates\comment\comment-form.php` - recaptcha template for WP comment
 
 #### Comment
- * logic: `inc\woocommerce\comment\comment-backend.php` - backend validation of recaptcha
- * tpl: `woocommerce-custom\comment\comment-form.php` - recaptcha markup
  * js: `assets\js\modules\comment.js` - add class is-invalid when recaptcha invalid (when came from backend) and reset recaptcha
+ * logic: `inc\comment\comment-backend.php` - run backend validation recaptcha function
+ * tpl: `woocommerce-custom\comment\comment-form.php` - recaptcha template for Woo review
