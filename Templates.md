@@ -24,7 +24,7 @@
 
 
 ### Code
-   * **folder `templates`** contains page templates, except is `page.php` (default page template) & `index.php` (used by default for frontpage) - both are default templates and must be at root
+   * **folder `templates`** contains custom page templates and partials.
    * **folder `woocommerce`** contain woocommerce overrides: some templates slightly changed like `woocommerce\product-searchform.php`, but some is in fact 100% custom template like `woocommerce\single-product.php`
    * **folder `woocommerce-custom`** contain custom template's files for woocommerce
    * **root of theme** contain `footer.php`, `header.php`, `index.php`, `page.php`
