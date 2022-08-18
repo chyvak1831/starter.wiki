@@ -145,7 +145,7 @@ Comments extended by a few _cool_ features, each can be enabled/disabled in cust
 
 ### Extended rating
 (woocommerce only feature)
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v2.0.0/comment/08.jpg" alt="Comment - Extended rating">
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/08.jpg" alt="Comment - Extended rating">
 
 Extend default rating up to 3 separate ratings.  
 **Default rating**: available to change by changing value in inputs `.js_rating_input` (`woocommerce-custom\comment\comment-form.php`).  
@@ -165,7 +165,7 @@ Files:
 
 ### Low-rating popup
 (woocommerce only feature)
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v2.0.0/comment/09.jpg" alt="Comment - Low-rating popup">
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/09.jpg" alt="Comment - Low-rating popup">
 
 Display popup when low rating comment - low rating is < 4 by default (can be changed in attribute `data-minimum_rating="4"`, `woocommerce-custom\comment\comment-form.php`).  
 Files:
@@ -178,7 +178,7 @@ Files:
 
 
 ### "Privacy Policy" checkbox
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v2.0.0/comment/10.jpg" alt="Comment - 'Privacy Policy' checkbox">
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/10.jpg" alt="Comment - 'Privacy Policy' checkbox">
 
 Block sending comment without privacy agreeing.  
 Files:
@@ -191,7 +191,7 @@ Files:
 
 
 ### Fileuploader
-<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/archive/v2.0.0/comment/12.jpg" alt="Comment - File">
+<img src="https://raw.githubusercontent.com/chyvak1831/starter_img/master/screenshots/comment/since2.0.0/12.jpg" alt="Comment - File">
 
 Files:
  * ACF `Comment additional fields`
